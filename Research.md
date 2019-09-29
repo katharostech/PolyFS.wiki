@@ -6,6 +6,7 @@
 * [Sled](https://github.com/spacejam/sled) - High performance local KeyValue store that will back all of our persisted data.
 * [raft-rs](https://github.com/pingcap/raft-rs) - Raft implementation in Rust.
 * [RoaringTreemap](https://docs.rs/roaring/0.5.2/roaring/treemap/struct.RoaringTreemap.html) - Bitmap that can be used for tracking inode availability in the filesystem.
+* [xxHash](https://github.com/Cyan4973/xxHash) and the [Rust bindings](https://github.com/shepmaster/twox-hash). Fast hashing function that could be used to hash the keys for the storage index.
 
 # References
 
